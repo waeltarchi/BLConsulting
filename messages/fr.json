@@ -1,0 +1,335 @@
+{
+  "meta": {
+    "title": "BL Consulting — Étudier en Italie, votre dossier entre de bonnes mains",
+    "description": "BL Consulting, agence basée à Sfax (Tunisie), accompagne les étudiants de A à Z pour étudier dans les universités italiennes : étude de dossier, test de langue, inscription universitaire, équivalence du diplôme, visa, bourse et foyer."
+  },
+  "nav": {
+    "home": "Accueil",
+    "services": "Services",
+    "about": "À propos",
+    "testimonials": "Témoignages",
+    "universities": "Universités",
+    "contact": "Contact",
+    "cta": "Réserver une consultation",
+    "menu": "Menu",
+    "language": "Langue"
+  },
+  "hero": {
+    "badge": "Agence à Sfax · Études en Italie",
+    "title": "Étudiez en Italie : on vous accompagne <hl>de A à Z</hl>, du choix de l'université jusqu'à votre arrivée.",
+    "subtitle": "Étude de dossier, inscription universitaire, bourse, logement et visa : un seul interlocuteur, dans notre bureau à Sfax ou à distance.",
+    "ctaPrimary": "Réserver une consultation gratuite",
+    "ctaWhatsapp": "Discuter sur WhatsApp",
+    "cardItems": [
+      "Analyse du dossier",
+      "Inscription universitaire",
+      "Test de langue",
+      "Bourse et foyer",
+      "Dépôt de visa",
+      "Arrivée en Italie"
+    ],
+    "imageAlt": "Deux jeunes diplômés italiens portant la couronne de laurier et leur mémoire de laurea",
+    "officeBadge": "Bureau à Sfax",
+    "officeBadgeSub": "Rendez-vous sur place ou en ligne",
+    "officeBadgeLink": "Voir sur Google Maps"
+  },
+  "services": {
+    "eyebrow": "Nos services",
+    "title": "Un accompagnement complet, du dossier à l'arrivée",
+    "subtitle": "Chaque étudiant est unique. Nous construisons un dossier solide et adapté à votre profil et à vos ambitions.",
+    "more": "Voir le détail des services",
+    "items": [
+      {
+        "title": "Étude et évaluation du dossier",
+        "desc": "Analyse de votre parcours, de vos diplômes et de vos notes pour identifier les formations accessibles.",
+        "details": [
+          "Analyse des relevés de notes et diplômes",
+          "Conseils pour renforcer votre profil"
+        ]
+      },
+      {
+        "title": "Choix de l'université et de la filière",
+        "desc": "Sélection des universités et des cursus (licence, master) les plus adaptés à votre projet.",
+        "details": [
+        ]
+      },
+      {
+        "title": "Inscription à l'université",
+        "desc": "Admission à l’université choisie, au niveau approprié : licence ou master.",
+        "details": [
+        ]
+      },
+      {
+        "title": "Test de langue",
+        "desc": "1- Cours d’anglais : L’étudiant s’inscrira et passera l’examen IELTS.\n2- Cours d’italien : BL Consulting réservera le test d’italien en ligne (ITA-L2 – CISIA), exigé par l’université.",
+        "details": []
+      },
+      {
+        "title": "Équivalence du diplôme (déclaration de valeur ou CIMEA)",
+        "desc": "Obtention, auprès d'une autorité officielle, d'un document qui atteste l'authenticité de votre diplôme et confirme qu'il donne accès à l'université en Italie.",
+        "details": [
+          "Vérification et préparation des documents",
+          "Suivi jusqu'à l'obtention de l'attestation officielle"
+        ]
+      },
+      {
+        "title": "Bourse et foyer",
+        "desc": "Demande de bourse régionale et de place en résidence universitaire (foyer).",
+        "details": [
+          "Dépôt des demandes de bourse",
+          "Demande de place en foyer universitaire"
+        ]
+      },
+      {
+        "title": "Dossier de visa étudiant",
+        "desc": "Préparation complète du dossier de visa d'études.",
+        "details": [
+        ]
+      },
+      {
+        "title": "Après l'arrivée en Italie (Extra)",
+        "desc": "Accompagnement dès les premières démarches jusqu’au dépôt de votre demande de carte de séjour.",
+        "details": [
+          "Dépôt de la demande de carte de séjour (permesso di soggiorno)"
+        ]
+      }
+    ]
+  },
+  "commitment": {
+    "eyebrow": "À propos",
+    "text": "Notre équipe compte 3 ans d'expérience dans l'accompagnement des étudiants tunisiens vers les universités publiques italiennes : plus de 100 étudiants accompagnés, avec un taux d'admission universitaire de 100 %.",
+    "testimonialsLink": "Découvrez les visas obtenus par nos étudiants",
+    "whyTitle": "Pourquoi nous choisir ?",
+    "fullSupport": {
+      "title": "Un accompagnement jusqu'à la fin de votre dossier",
+      "desc": "Beaucoup d'agences s'arrêtent à l'inscription et vous laissent gérer le reste. Chez BL Consulting, nous suivons votre dossier de la première étape jusqu'à votre arrivée en Italie.",
+      "othersTitle": "Ailleurs, vous faites seul",
+      "others": [
+        "Réserver et passer le test d'italien",
+        "Payer les frais de candidature à la faculté",
+        "Obtenir l'équivalence du diplôme"
+      ],
+      "usTitle": "Avec nous, on s'en charge",
+      "us": [
+        "Réservation et passation du test d'italien",
+        "Paiement des frais de candidature à la faculté",
+        "Obtention de l'équivalence du diplôme"
+      ]
+    },
+    "guarantee": {
+      "badge": "Garantie",
+      "title": "Admission garantie, ou on vous rembourse",
+      "desc": "Nous croyons en notre méthode : si vous n'obtenez pas d'admission dans une université italienne, nous vous remboursons.",
+      "highlight": "Pas d'admission = remboursement"
+    }
+  },
+  "universities": {
+    "eyebrow": "Destinations",
+    "title": "Les grandes villes universitaires italiennes",
+    "subtitle": "Nous accompagnons les candidats vers les universités publiques italiennes.",
+    "note": "Et bien d'autres : Catane, Urbino, Udine, Pescara, Salerne…",
+    "cities": [
+      {
+        "name": "Bologne",
+        "unis": " Università degli Studi di Bologna"
+      },
+      {
+        "name": "Turin",
+        "unis": "Università degli studi di Torino"
+      },
+      {
+        "name": "Trieste",
+        "unis": "Università degli Studi di Trieste"
+      },
+      {
+        "name": "Ancône",
+        "unis": "Università Politecnica delle Marche"
+      },
+      {
+        "name": "Naples",
+        "unis": "Università degli Studi di Napoli Federico II, Università degli Studi di Napoli « Parthenope »"
+      },
+      {
+        "name": "Gênes",
+        "unis": "Università degli Studi di Genova"
+      }
+    ]
+  },
+  "why": {
+    "eyebrow": "Pourquoi BL Consulting",
+    "title": "Un partenaire de confiance pour votre avenir",
+    "items": [
+      {
+        "title": "Accompagnement personnalisé",
+        "desc": "Un conseiller dédié qui connaît votre dossier et répond à vos questions."
+      },
+      {
+        "title": "Expertise du système italien",
+        "desc": "Nous maîtrisons les procédures, les calendriers et les exigences de chaque université."
+      },
+      {
+        "title": "Transparence totale",
+        "desc": "Des tarifs clairs et un suivi de chaque étape de votre dossier."
+      },
+      {
+        "title": "Suivi jusqu'à l'arrivée",
+        "desc": "Nous restons présents après l’obtention du visa : dépôt de la demande de carte de séjour."
+      }
+    ]
+  },
+  "stats": {
+    "students": "Étudiants accompagnés",
+    "admissionRate": "Taux d'admission universitaire",
+    "visaRate": "Visas accordés",
+    "partnerUniversities": "Universités partenaires",
+    "yearsExperience": "Années d'expérience"
+  },
+  "office": {
+    "eyebrow": "Notre bureau",
+    "title": "Venez nous rencontrer à Sfax",
+    "address": "Adresse",
+    "hours": "Horaires",
+    "phone": "WhatsApp",
+    "directions": "Itinéraire",
+    "book": "Prendre rendez-vous",
+    "photoAlt": "Bureau de BL Consulting à Sfax"
+  },
+  "testimonials": {
+    "eyebrow": "Nos réussites",
+    "title": "Des visas obtenus par nos étudiants",
+    "subtitle": "Quelques visas d'études délivrés à des étudiants que nous avons accompagnés, avec leur filière et leur langue d'enseignement.",
+    "language": "Langue d'enseignement : {lang}",
+    "note": "Les informations personnelles ont été masquées pour protéger la vie privée de nos étudiants.",
+    "alt": "Visa d'études italien obtenu par un étudiant BL Consulting",
+    "open": "Agrandir",
+    "close": "Fermer",
+    "prev": "Visa précédent",
+    "next": "Visa suivant"
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Parlons de votre projet",
+    "subtitle": "Remplissez le formulaire ou contactez-nous directement. Un conseiller vous répondra rapidement.",
+    "form": {
+      "email": "E-mail",
+      "phone": "Numéro WhatsApp",
+      "level": "Niveau d'études",
+      "levelPlaceholder": "Sélectionnez votre niveau…",
+      "field": "Filière souhaitée",
+      "message": "Votre note ou question",
+      "submit": "Envoyer ma demande",
+      "sending": "Envoi en cours…",
+      "success": "Merci ! Votre demande a bien été envoyée. Nous vous recontactons très vite.",
+      "error": "Une erreur est survenue. Réessayez ou contactez-nous sur WhatsApp.",
+      "required": "Veuillez remplir correctement les champs indiqués en rouge.",
+      "lastName": "Nom",
+      "firstName": "Prénom",
+      "age": "Âge",
+      "optional": "facultatif",
+      "levelOptions": {
+        "bac_current": "Bac en cours",
+        "licence_current": "Licence en cours",
+        "master_current": "Master en cours",
+        "bac_done": "Bac obtenu",
+        "licence_done": "Licence obtenue",
+        "master_done": "Master obtenu",
+        "other": "Autre"
+      },
+      "levelOther": "Précisez votre niveau",
+      "levelOtherPlaceholder": "Ex. : BTS, DUT, doctorat, classe prépa…",
+      "successTitle": "Merci {firstName}, votre demande est envoyée !",
+      "successEmail": "Un e-mail de confirmation vient d'être envoyé à <b>{email}</b>.",
+      "successSpam": "Vous ne le voyez pas ? Pensez à vérifier vos spams.",
+      "successNext": "Un conseiller vous contactera.",
+      "successAgain": "Envoyer une autre demande",
+      "city": "Ville",
+      "next": "Continuer",
+      "back": "Retour",
+      "progress": "Étape {step} sur {total}",
+      "progressDone": "Formulaire terminé",
+      "steps": {
+        "identity": "Vos coordonnées",
+        "studies": "Vos études",
+        "project": "Projet d'études souhaité",
+        "note": "Note ou question"
+      },
+      "placeholders": {
+        "firstName": "Ex. : Mohamed",
+        "lastName": "Ex. : trabelsi",
+        "age": "Ex. : 22",
+        "email": "Ex. : vous@exemple.com",
+        "phone": "Ex. : +216 98 777 777",
+        "city": "Ex. : Sfax",
+        "school": "Ex. : Lycée Hédi Chaker, Université de Sfax…",
+        "schoolField": "Ex. : Sciences expérimentales",
+        "gradYear": "Ex. : 2026",
+        "preferredCity": "Ex. : Bologne, Turin, Naples…",
+        "message": "Une précision sur votre projet, une question pour nous…",
+        "field": "Ex. : Informatique, Économie et gestion, Architecture…"
+      },
+      "school": "Nom de l'établissement",
+      "schoolField": "Filière de l'établissement",
+      "gradYear": "Année d'obtention",
+      "gradYearExpected": "Année d'obtention prévue",
+      "addDiploma": "Ajouter un diplôme",
+      "removeDiploma": "Supprimer",
+      "diploma": "Diplôme {n}",
+      "diplomaSingle": "Diplôme",
+      "projectIntro": "Ce que vous souhaitez étudier en Italie pour {year}.",
+      "academicYear": "Année académique",
+      "target": "Niveau du diplôme visé",
+      "targetOptions": {
+        "bachelor": "Licence",
+        "master": "Master"
+      },
+      "teaching": "Langue d'enseignement préférée",
+      "teachingOptions": {
+        "italian": "Italien",
+        "english": "Anglais",
+        "unsure": "Je ne sais pas encore"
+      },
+      "preferredCity": "Ville préférée",
+      "selectPlaceholder": "Sélectionner…"
+    },
+    "info": {
+      "hoursValue": "Lun – Ven : 9h00 – 17h00"
+    }
+  },
+  "servicesPage": {
+    "title": "Nos services",
+    "subtitle": "De l'étude de votre dossier jusqu'à votre arrivée en Italie, nous prenons en charge chaque étape."
+  },
+  "contactPage": {
+    "title": "Contactez-nous",
+    "subtitle": "Une question, un projet ? Nous évaluons votre dossier gratuitement."
+  },
+  "footer": {
+    "tagline": "Nous guidons les étudiants vers la bonne université, le bon programme et le bon avenir en Italie.",
+    "links": "Navigation",
+    "contact": "Contact",
+    "rights": "Tous droits réservés."
+  },
+  "whatsapp": {
+    "label": "Nous écrire sur WhatsApp",
+    "message": "Bonjour BL Consulting, je souhaite étudier en Italie et j'aimerais faire évaluer mon dossier.",
+    "consultationMessage": "Bonjour BL Consulting, je souhaite réserver une consultation gratuite pour étudier en Italie."
+  },
+  "emails": {
+    "confirmation": {
+      "subject": "Nous avons bien reçu votre demande — BL Consulting",
+      "preheader": "Un conseiller vous contactera.",
+      "greeting": "Bonjour {firstName},",
+      "intro": "Merci pour votre confiance ! Nous avons bien reçu votre demande de consultation pour étudier en Italie.",
+      "next": "Un conseiller BL Consulting étudie votre profil et vous recontactera.",
+      "recapTitle": "Récapitulatif de votre demande",
+      "whatsapp": "Une question urgente ? Écrivez-nous sur WhatsApp",
+      "office": "Notre bureau",
+      "signature": "À très bientôt,\nL'équipe BL Consulting",
+      "footer": "Vous recevez cet e-mail car vous avez rempli le formulaire de contact sur notre site. Si ce n'est pas vous, ignorez simplement ce message."
+    }
+  },
+  "social": {
+    "instagram": "BL Consulting sur Instagram",
+    "facebook": "BL Consulting sur Facebook"
+  }
+}

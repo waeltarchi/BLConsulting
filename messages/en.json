@@ -1,0 +1,335 @@
+{
+  "meta": {
+    "title": "BL Consulting — Study in Italy, your application in good hands",
+    "description": "BL Consulting, an agency based in Sfax (Tunisia), supports students from A to Z to study at Italian universities: Student Profile Review, language test, university admission, diploma equivalence, visa, scholarship and student housing."
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "about": "About us",
+    "testimonials": "Testimonials",
+    "universities": "Universities",
+    "contact": "Contact",
+    "cta": "Book a consultation",
+    "menu": "Menu",
+    "language": "Language"
+  },
+  "hero": {
+    "badge": "Agency in Sfax · Study in Italy",
+    "title": "Study in Italy: we support you <hl>from A to Z</hl>, from choosing your university to your arrival.",
+    "subtitle": "Student Profile Review, university admission, scholarship, housing and visa: one single contact, at our office in Sfax or remotely.",
+    "ctaPrimary": "Book a free consultation",
+    "ctaWhatsapp": "Chat on WhatsApp",
+    "cardItems": [
+      "Student Profile Review",
+      "University admission",
+      "Language test",
+      "Scholarship and housing",
+      "Visa application",
+      "Arrival in Italy"
+    ],
+    "imageAlt": "Two young Italian graduates wearing laurel wreaths and holding their laurea thesis",
+    "officeBadge": "Office in Sfax",
+    "officeBadgeSub": "Meet us in person or online",
+    "officeBadgeLink": "View on Google Maps"
+  },
+  "services": {
+    "eyebrow": "Our services",
+    "title": "Complete support, from application to arrival",
+    "subtitle": "Every student is unique. We build a strong application tailored to your profile and your ambitions.",
+    "more": "See all services",
+    "items": [
+      {
+        "title": "Student Profile Review and assessment",
+        "desc": "Analysis of your background, diplomas and grades to identify the programmes open to you.",
+        "details": [
+          "Review of transcripts and diplomas",
+          "Advice to strengthen your profile"
+        ]
+      },
+      {
+        "title": "Choice of university and programme",
+        "desc": "Selection of the universities and programmes (bachelor's, master's) best suited to your goals.",
+        "details": [
+        ]
+      },
+      {
+        "title": "University admission",
+        "desc": "Admission to the chosen university at the appropriate level: bachelor's or master's.",
+        "details": [
+        ]
+      },
+      {
+        "title": "Language test",
+        "desc": "1- English Course: The student will register for and sit the IELTS exam.\n2- Italian Course: BL Consulting will book the online Italian language test (ITA-L2 – CISIA), required by the university.",
+        "details": []
+      },
+      {
+        "title": "Diploma equivalence (declaration of value or CIMEA)",
+        "desc": "Obtaining, from an official authority, a document that certifies your diploma is authentic and confirms it gives access to university in Italy.",
+        "details": [
+          "Document check and preparation",
+          "Follow-up until the official certificate is issued"
+        ]
+      },
+      {
+        "title": "Scholarship and student housing",
+        "desc": "Application for a regional scholarship and a place in a university residence.",
+        "details": [
+          "Submission of scholarship applications.",
+          "Applying for a place in a university residence"
+        ]
+      },
+      {
+        "title": "Student visa application",
+        "desc": "Full preparation of the study visa file.",
+        "details": [
+        ]
+      },
+      {
+        "title": "After arriving in Italy (Extra)",
+        "desc": "Support from your very first steps up to submitting your residence permit application.",
+        "details": [
+          "Submitting the residence permit application (permesso di soggiorno)"
+        ]
+      }
+    ]
+  },
+  "commitment": {
+    "eyebrow": "About us",
+    "text": "Our team has 3 years of experience guiding Tunisian students to Italian public universities: more than 100 students supported, with a 100% university admission rate.",
+    "testimonialsLink": "See the visas obtained by our students",
+    "whyTitle": "Why choose us?",
+    "fullSupport": {
+      "title": "Support until your application is complete",
+      "desc": "Many agencies stop at enrolment and leave you to handle the rest. At BL Consulting, we follow your application from the very first step until you arrive in Italy.",
+      "othersTitle": "Elsewhere, you do it alone",
+      "others": [
+        "Book and take the Italian test",
+        "Pay the university application fees",
+        "Obtain the diploma equivalence"
+      ],
+      "usTitle": "With us, we take care of it",
+      "us": [
+        "Booking and taking the Italian test",
+        "Payment of the university application fees",
+        "Obtaining the diploma equivalence"
+      ]
+    },
+    "guarantee": {
+      "badge": "Guarantee",
+      "title": "Admission guaranteed, or your money back",
+      "desc": "We believe in our method: if you are not admitted to an Italian university, we refund you.",
+      "highlight": "No admission = refund"
+    }
+  },
+  "universities": {
+    "eyebrow": "Destinations",
+    "title": "Italy's major university cities",
+    "subtitle": "We guide applicants to Italian public universities.",
+    "note": "And many more: Catania, Urbino, Udine, Pescara, Salerno…",
+    "cities": [
+      {
+        "name": "Bologna",
+        "unis": " Università degli Studi di Bologna"
+      },
+      {
+        "name": "Turin",
+        "unis": "Università degli studi di Torino"
+      },
+      {
+        "name": "Trieste",
+        "unis": "Università degli Studi di Trieste"
+      },
+      {
+        "name": "Ancona",
+        "unis": "Università Politecnica delle Marche"
+      },
+      {
+        "name": "Naples",
+        "unis": "Università degli Studi di Napoli Federico II, Università degli Studi di Napoli “Parthenope”"
+      },
+      {
+        "name": "Genoa",
+        "unis": "Università degli Studi di Genova"
+      }
+    ]
+  },
+  "why": {
+    "eyebrow": "Why BL Consulting",
+    "title": "A trusted partner for your future",
+    "items": [
+      {
+        "title": "Personal support",
+        "desc": "A dedicated advisor who knows your file and answers your questions."
+      },
+      {
+        "title": "Expertise in the Italian system",
+        "desc": "We know the procedures, deadlines and requirements of each university."
+      },
+      {
+        "title": "Full transparency",
+        "desc": "Clear fees and updates at every stage of your application."
+      },
+      {
+        "title": "Support until arrival",
+        "desc": "We continue to support students after visa approval: residence permit application submission."
+      }
+    ]
+  },
+  "stats": {
+    "students": "Students supported",
+    "admissionRate": "University admission rate",
+    "visaRate": "Visa approval rate",
+    "partnerUniversities": "Partner universities",
+    "yearsExperience": "Years of experience"
+  },
+  "office": {
+    "eyebrow": "Our office",
+    "title": "Come and meet us in Sfax",
+    "address": "Address",
+    "hours": "Opening hours",
+    "phone": "WhatsApp",
+    "directions": "Get directions",
+    "book": "Book an appointment",
+    "photoAlt": "BL Consulting office in Sfax"
+  },
+  "testimonials": {
+    "eyebrow": "Our results",
+    "title": "Visas obtained by our students",
+    "subtitle": "A few of the student visas issued to students we supported, with their programme and language of instruction.",
+    "language": "Language of instruction: {lang}",
+    "note": "Personal information has been hidden to protect our students' privacy.",
+    "alt": "Italian student visa obtained by a BL Consulting student",
+    "open": "Enlarge",
+    "close": "Close",
+    "prev": "Previous visa",
+    "next": "Next visa"
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Let's talk about your plans",
+    "subtitle": "Fill in the form or contact us directly. An advisor will get back to you quickly.",
+    "form": {
+      "email": "Email",
+      "phone": "WhatsApp number",
+      "level": "Level of study",
+      "levelPlaceholder": "Select your level…",
+      "field": "Desired field of study",
+      "message": "Your note or question",
+      "submit": "Send my request",
+      "sending": "Sending…",
+      "success": "Thank you! Your request has been sent. We will get back to you very soon.",
+      "error": "Something went wrong. Please try again or contact us on WhatsApp.",
+      "required": "Please correctly fill in the fields highlighted in red.",
+      "lastName": "Last name",
+      "firstName": "First name",
+      "age": "Age",
+      "optional": "optional",
+      "levelOptions": {
+        "bac_current": "High school diploma in progress",
+        "licence_current": "Bachelor's degree in progress",
+        "master_current": "Master's degree in progress",
+        "bac_done": "High school diploma obtained",
+        "licence_done": "Bachelor's degree obtained",
+        "master_done": "Master's degree obtained",
+        "other": "Other"
+      },
+      "levelOther": "Specify your level",
+      "levelOtherPlaceholder": "E.g. HND, associate degree, PhD…",
+      "successTitle": "Thank you {firstName}, your request has been sent!",
+      "successEmail": "A confirmation email has just been sent to <b>{email}</b>.",
+      "successSpam": "Can't see it? Please check your spam folder.",
+      "successNext": "An advisor will contact you.",
+      "successAgain": "Send another request",
+      "city": "City",
+      "next": "Continue",
+      "back": "Back",
+      "progress": "Step {step} of {total}",
+      "progressDone": "Form completed",
+      "steps": {
+        "identity": "Your details",
+        "studies": "Your studies",
+        "project": "Desired study plan",
+        "note": "Note or question"
+      },
+      "placeholders": {
+        "firstName": "E.g. Mohamed",
+        "lastName": "E.g. Bouali",
+        "age": "E.g. 22",
+        "email": "E.g. you@example.com",
+        "phone": "E.g. +216 98 123 456",
+        "city": "E.g. Sfax",
+        "school": "E.g. Lycée Hédi Chaker, University of Sfax…",
+        "schoolField": "E.g. Experimental sciences",
+        "gradYear": "E.g. 2026",
+        "preferredCity": "E.g. Bologna, Turin, Naples…",
+        "message": "Any detail about your plans, or a question for us…",
+        "field": "E.g. Computer science, Economics, Architecture…"
+      },
+      "school": "Name of institution",
+      "schoolField": "Field of study at the institution",
+      "gradYear": "Year of graduation",
+      "gradYearExpected": "Expected year of graduation",
+      "addDiploma": "Add a diploma",
+      "removeDiploma": "Remove",
+      "diploma": "Diploma {n}",
+      "diplomaSingle": "Diploma",
+      "projectIntro": "What you would like to study in Italy for {year}.",
+      "academicYear": "Academic year",
+      "target": "Target degree level",
+      "targetOptions": {
+        "bachelor": "Bachelor's",
+        "master": "Master's"
+      },
+      "teaching": "Preferred language of instruction",
+      "teachingOptions": {
+        "italian": "Italian",
+        "english": "English",
+        "unsure": "I don't know yet"
+      },
+      "preferredCity": "Preferred city",
+      "selectPlaceholder": "Select…"
+    },
+    "info": {
+      "hoursValue": "Mon – Fri: 9:00 am – 5:00 pm"
+    }
+  },
+  "servicesPage": {
+    "title": "Our services",
+    "subtitle": "From reviewing your application to your arrival in Italy, we take care of every step."
+  },
+  "contactPage": {
+    "title": "Contact us",
+    "subtitle": "A question or a project? We review your application for free."
+  },
+  "footer": {
+    "tagline": "We guide students to the right university, the right programme and the right future in Italy.",
+    "links": "Navigation",
+    "contact": "Contact",
+    "rights": "All rights reserved."
+  },
+  "whatsapp": {
+    "label": "Message us on WhatsApp",
+    "message": "Hello BL Consulting, I would like to study in Italy and have my profile reviewed.",
+    "consultationMessage": "Hello BL Consulting, I would like to book a free consultation to study in Italy."
+  },
+  "emails": {
+    "confirmation": {
+      "subject": "We have received your request — BL Consulting",
+      "preheader": "An advisor will contact you.",
+      "greeting": "Hello {firstName},",
+      "intro": "Thank you for your trust! We have received your consultation request to study in Italy.",
+      "next": "A BL Consulting advisor is reviewing your profile and will will contact you.",
+      "recapTitle": "Summary of your request",
+      "whatsapp": "An urgent question? Message us on WhatsApp",
+      "office": "Our office",
+      "signature": "Talk soon,\nThe BL Consulting team",
+      "footer": "You are receiving this email because you filled in the contact form on our website. If this wasn't you, simply ignore this message."
+    }
+  },
+  "social": {
+    "instagram": "BL Consulting on Instagram",
+    "facebook": "BL Consulting on Facebook"
+  }
+}

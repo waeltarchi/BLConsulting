@@ -1,0 +1,12 @@
+{
+  "fr": {
+    "diplome": "Licence",
+    "filiere": "Informatique",
+    "langue": "anglais"
+  },
+  "en": {
+    "diplome": "Bachelor",
+    "filiere": "Computer Science",
+    "langue": "English"
+  }
+}

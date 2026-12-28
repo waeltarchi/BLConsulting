@@ -1,0 +1,10 @@
+# DOMAIN=blconsulting.site, www.blconsulting.site → HTTPS automatique (Let's Encrypt)
+# DOMAIN=:80                                      → HTTP simple sur l'IP (test, sans domaine)
+{$DOMAIN} {
+	# www.blconsulting.site → blconsulting.site (une seule adresse officielle, mieux pour Google)
+	@www header_regexp www Host ^www\.(.+)$
+	redir @www https://{re.www.1}{uri} permanent
+
+	encode zstd gzip
+	reverse_proxy web:3000
+}
